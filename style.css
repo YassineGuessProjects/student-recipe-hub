@@ -1,0 +1,171 @@
+
+        /* Main Page */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f5f5f5;
+    color: #333333;
+}
+
+        /* Navigation Bar */
+nav {
+    background-color: #333333;
+     color: white;
+    padding: 15px;
+}
+
+nav h2 {
+     margin: 0;
+}
+
+nav ul {
+    list-style: none;
+     padding: 0;
+}
+
+nav li {
+      display: inline-block;
+    margin-right: 20px;
+}
+
+nav a {
+    color: white;
+     text-decoration: none;
+}
+
+    nav a:hover {
+     text-decoration: underline;
+}
+
+/* Welcome Header */
+header {
+    background-color: #e0e0e0;
+    text-align: center;
+    padding: 40px;
+}
+
+/* Main Content */
+.content {
+    padding: 25px;
+       max-width: 1000px;
+    margin: auto;
+}
+
+.content h2 {
+    text-align: center;
+}
+
+/* Pictures */
+.image-container {
+    display: flex;
+       justify-content: center;
+    gap: 30px;
+      flex-wrap: wrap;
+}
+
+.food {
+    background-color: white;
+       padding: 15px;
+       border: 1px solid #cccccc;
+    text-align: center;
+}
+
+.food img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+}
+
+.about-image {
+    width: 100%;
+      max-width: 500px;
+      display: block;
+    margin: 20px auto;
+}
+
+/* Recipe Table */
+table {
+      width: 100%;
+    border-collapse: collapse;
+     background-color: white;
+}
+
+th, td {
+    border: 1px solid #333333;
+    padding: 12px;
+      text-align: center;
+}
+
+th {
+     background-color: #dddddd;
+}
+
+/* Form */
+form {
+      max-width: 600px;
+    margin: auto;
+      background-color: white;
+    padding: 20px;
+     border: 1px solid #cccccc;
+}
+
+label {
+    display: block;
+     margin-top: 15px;
+}
+
+input, textarea, select {
+    width: 100%;
+      padding: 10px;
+     margin-top: 5px;
+    box-sizing: border-box;
+}
+
+button {
+    background-color: #333333;
+    color: white;
+     padding: 12px 20px;
+    border: none;
+     margin-top: 20px;
+    cursor: pointer;
+}
+
+button:hover {
+              background-color: #555555;
+}
+
+/* Footer */
+footer {
+    background-color: #333333;
+      color: white;
+    text-align: center;
+       padding: 15px;
+             margin-top: 30px;
+}
+
+/* Mobile Design */
+        @media screen and (max-width: 600px) {
+
+    nav li {
+        display: block;
+        margin: 10px 0;
+    }
+
+    .image-container {
+         flex-direction: column;
+        align-items: center;
+    }
+
+    .food img {
+        max-width: 100%;
+    }
+
+     table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 6px;
+    }
+
+}
